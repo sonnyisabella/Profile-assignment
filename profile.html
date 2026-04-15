@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile Page</title>
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 20px;
+        }
+
+        .container {
+            border: 2px solid black;
+            width: 65%;
+            margin: auto;
+        }
+
+        .row {
+            display: flex;
+            border-bottom: 2px solid black;
+        }
+
+        .column {
+            flex: 1;
+            padding: 20px;
+            border-right: 2px solid black;
+        }
+
+        .column:last-child {
+            border-right: none;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        table {
+            width: 75%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .contacts {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .contacts a {
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .contact-row  {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-item img {
+            width: 24px;
+            height: 24px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="row">
+        <div class="column profile">
+            <img src="ISABELLA.jpg" alt="My Picture">
+            
+            <div>
+                <h2>My Bio-Data</h2>
+                <p>
+                    My name is Anena Sonny Isabella. I am a second year Information Technology and Computing student at Kyambogo University,with a strong interest in software engineering. I am passionate about programming and web development. I enjoy learning new skills and improving
+                    my knowledge in web development and software engineering.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="column">
+            <h3>Educational Background</h3>
+            <ol>
+                <li>Kyambogo University, Bachelor In Information Technology and Computing, 2024-2027</li>
+                <li>St. Mary's Kitende, Uganda Advanced Certificate of Education, 2022-2023</li>
+                <li>Seeta High School, Uganda Certificate of Education, 2017-2021</li>
+                <li>Sir Apollo Kaggwa Old Kampla, Primary Leaving Examinations, 2011-2016</li>
+            </ol>
+        </div>
+
+        <div class="column">
+            <h3>Hobbies and Skills</h3>
+            <ul>
+                <li>Programming (C++, C, Python)</li>
+                <li>Web Development</li>
+                <li>Reading Tech Articles</li>
+                <li>Watching educational tutorials</li>
+                <li>Watching Series</li>
+                <li>Listening to Music</li>
+                <li>Cooking</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="column">
+            <h3>Schedule of a day in my life</h3>
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                </tr>
+                <tr>
+                    <td>5:30am</td>
+                    <td>Prayer and Bible Time</td>
+                </tr>
+                <tr>
+                    <td>6:00-7:00am</td>
+                    <td>Watching Tutorials and Personal Practice</td>
+                </tr>
+                <tr>
+                    <td>8:00am-12:00pm</td>
+                    <td>Lectures</td>
+                </tr>
+                <tr>
+                    <td>1:00-2:00pm</td>
+                    <td>Lunch Break</td>
+                </tr>
+                <tr>
+                    <td>2:30-5:00pm</td>
+                    <td>Group Discussions/ Personal Revision</td>
+                </tr>
+                <tr>
+                    <td>8:30-10:00pm</td>
+                    <td>Programming Practice</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="contact-row">
+            <div class="contact-item">
+                <img src="email.png" alt="Email">
+                <span>isabellaanena18@gmail.com</span>
+            </div>
+            <div class="contact-item">
+                <img src="telephone.png" alt="Telephone">
+                <span>+256741582974</span>
+            </div>
+            <div class="contact-item">
+                <img src="download.jpg" alt="Instagram">
+                <span>@xonnie</span>
+            </div>
+    </div>
+
+</div>
+
+</body>
+</html>
